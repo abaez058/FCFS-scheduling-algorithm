@@ -1,0 +1,7 @@
+First-Come-First-Served (FCFS):
+PID      Turnaround_Time      Waiting_Time
+1        5                    0
+2        6                    3
+3        10                   2
+Average Turnaround Time: 7.00
+Average Waiting Time: 1.67
